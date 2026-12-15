@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://fiscaly.solutions/</loc>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://fiscaly.solutions/" />
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://fiscaly.solutions/nl/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fiscaly.solutions/" />
+<changefreq>monthly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://fiscaly.solutions/nl/</loc>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://fiscaly.solutions/" />
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://fiscaly.solutions/nl/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fiscaly.solutions/" />
+<changefreq>monthly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://fiscaly.solutions/mentions-legales/</loc>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://fiscaly.solutions/mentions-legales/" />
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://fiscaly.solutions/nl/juridisch/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fiscaly.solutions/mentions-legales/" />
+<changefreq>yearly</changefreq>
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://fiscaly.solutions/nl/juridisch/</loc>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://fiscaly.solutions/mentions-legales/" />
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://fiscaly.solutions/nl/juridisch/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fiscaly.solutions/mentions-legales/" />
+<changefreq>yearly</changefreq>
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://fiscaly.solutions/confidentialite/</loc>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://fiscaly.solutions/confidentialite/" />
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://fiscaly.solutions/nl/privacy/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fiscaly.solutions/confidentialite/" />
+<changefreq>yearly</changefreq>
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://fiscaly.solutions/nl/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://fiscaly.solutions/confidentialite/" />
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://fiscaly.solutions/nl/privacy/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fiscaly.solutions/confidentialite/" />
+<changefreq>yearly</changefreq>
+<priority>0.3</priority>
+</url>
+</urlset>
